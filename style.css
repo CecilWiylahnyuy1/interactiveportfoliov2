@@ -1,0 +1,307 @@
+body {
+  /* background-image: url("downloaded_images/images\ \(28\).jpg");*/
+  background-color: white;
+   background-size: cover;
+   background-repeat: no-repeat;
+   background-position: center;
+ }
+ /*body {
+   background-color: lightblue;
+ }*/
+ 
+/*div {
+   width: 200px;
+   max-width: 200px;
+   border: 15px solid green;
+   padding: 20px;
+ }*/
+p {
+   text-align: center;
+   color: black;
+ }
+ /* {
+   text-align: center;
+   color: blue;
+ } 
+ */
+/*.head {
+   text-align: left;
+   background-color:  rgb(46, 45, 45);
+ }  */
+.header-section{
+ text-align: right;
+ color: black;
+}
+ h1 {
+ text-align: center;
+ color: black;
+}
+
+h2 {
+ text-align: center;
+ color: black;
+}
+.circle-image {
+ transform: translateX(-200px);
+ border:4px black ;
+}
+.circle-image {
+ position: relative;
+ top: 50px;
+ 
+}
+.circle-image {
+ width: 150px;
+ height: 150px;
+ border-radius: 50%;
+ border: 9px white;
+ object-fit: cover;
+ display: block;
+ margin: 0 auto;
+ /*border: 4px solid white;*/
+}
+.circle-image {
+ position: relative;
+ width: 150px;
+ height: 150px;
+}
+
+.circle-image {
+ width: 150px;
+ height: 150px;
+ border-radius: 50%;
+ object-fit: cover;
+}
+
+.span {
+ position: relative;
+ bottom: 15px;
+ right: 5px;
+ width: 25px;
+ height: 25px;
+ background-color: rgb(7, 146, 7);
+ border: 4px solid black;
+ border-radius: 50%;
+ top: 20px;
+ z-index: 2;
+ transform: translateX(-60px);
+}
+.circle-image {
+ position: relative;
+ text-align: left;
+}
+
+.circle-image img {
+ width: 180px;
+ height: 180px;
+ border-radius: 50%;
+ object-fit: cover;
+ position: relative;
+ z-index: 1;
+}
+
+/* Thick line across the page */
+.line {
+ position: absolute;
+ left: 0;
+ width: 100%;
+ height: 9px; /* thickness */
+ background: rgb(5, 4, 4);
+}
+.color {
+ background: gray;
+}
+.color {
+ background-image: url("downloaded_images/images\ \(25\).jpg");;
+ padding: 20px;
+ border-radius: 10px;
+}
+
+.skills {
+ display: flex;
+ flex-wrap: wrap;
+ justify-content: center;
+ gap: 20px;
+}
+.skills li {
+ background-color:  rgb(46, 45, 45); 
+ text-align: center;
+ color:white;
+ padding: 20px;
+ 
+}
+.skills li {
+ padding: 20px;
+ margin: 10px;
+ border: 2px rgb(46, 45, 45);
+ border-radius: 10px;
+ background-color:rgb(97, 93, 93);
+ width: 150px;
+ text-align: center;
+}
+.interests {
+ display:flex;
+ flex-wrap: wrap;
+ justify-content: center;
+ gap: 20px;
+}
+.interests li{
+ background-image: url("downloaded_images/images\ \(30\).jpg");
+ padding: 20px;
+ border-radius: 10px;
+} 
+.interests li {
+ padding: 20px;
+ margin: 10px;
+ border: 2px solid blue;
+ border-radius: 10px;
+ background-color: white;
+ width: 150px;
+ text-align: center;
+}
+
+@media (max-width: 768px) {
+ .interests {
+   flex-direction: column;
+   align-items: center;
+ }
+
+ div {
+   width: 90%;
+   padding: 20px;
+ }
+
+ body {
+   background-size: cover;
+ }
+}
+h3 {
+   text-align: center;
+   color: black;
+ }
+ 
+ h4 {
+   text-align:center;
+   color: black;
+ }
+ 
+ footer {
+   background-color:gray;
+   color: white;
+   padding: 30px 20px;
+   text-align: right;
+ }
+ /* Base design for mobile */
+.container {
+ display: block;
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+ .container {
+   display: flex;
+ }
+}
+
+/* Desktop */
+@media (min-width: 1200px) {
+ .container {
+   max-width: 1200px;
+ }
+}
+@media (min-width: 768px) {
+ /* tablet styles */
+}
+
+@media (min-width: 1024px) {
+ /* desktop styles */
+}
+.projects {
+ display: grid;
+ grid-template-columns: repeat(3, 1fr);
+ gap: 20px;
+}
+@media(max-width: 600px){
+ .projects {
+    grid-template-columns: 1fr;
+ }
+}
+.settings-wrapper {
+ position:relative;
+}
+
+.settings-btn {
+ background: none;
+ border: none;
+ font-size: 1.4rem;
+ cursor: pointer;
+ padding: 0.4rem;
+ border-radius: 8px;
+ transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.settings-btn:hover {
+ background: rgba(0, 0, 0, 0.08);
+ transform: rotate(20deg);
+}
+
+.settings-panel {
+ position: absolute;
+ top: calc(100% + 8px);
+ right: 0;
+ background: #fff;
+ color: #111;
+ border-radius: 10px;
+ box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+ padding: 0.75rem 1rem;
+ min-width: 180px;
+ z-index: 100;
+
+ opacity: 0;
+ transform: translateY(-8px);
+ pointer-events: none;
+ transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.settings-panel:not(.hidden) {
+ opacity: 1;
+ transform: translateY(0);
+ pointer-events: auto;
+}
+
+.settings-row {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ gap: 1rem;
+}
+
+.theme-toggle {
+ border: 1px solid currentColor;
+ background: none;
+ color: inherit;
+ padding: 0.35rem 0.7rem;
+ border-radius: 6px;
+ cursor: pointer;
+ font-size: 0.9rem;
+}
+
+/* ---------- DARK MODE (applied when JS adds "dark-mode" class to <body>) ---------- */
+body.dark-mode {
+ background-color: black;
+ color: white;
+}
+
+body.dark-mode p,
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode .header-section {
+ color: white;
+}
+
+body.dark-mode .settings-panel {
+ background: #1e1e1e;
+ color: #f2f2f2;
+}
